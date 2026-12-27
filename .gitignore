@@ -1,0 +1,12 @@
+# Quartus outputs
+db/
+incremental_db/
+output_files/
+simulation/
+*.bak
+*.qws
+
+# cocotb / Python outputs
+sim_build/
+__pycache__/
+*.pyc
